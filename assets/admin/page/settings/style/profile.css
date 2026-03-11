@@ -1,0 +1,426 @@
+.profile-page-wrapper {
+    padding: 24px;
+    max-width: 960px;
+    margin: 0 auto;
+    font-family: "Segoe UI", sans-serif;
+    background-color: #fff;
+}
+
+.profile-title {
+    font-size: 22px;
+    margin-bottom: 24px;
+    color: #333;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 8px;
+}
+
+.profile-select-block select {
+    width: 100%;
+    padding: 2px 12px;
+    font-size: 16px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    background-color: #fafafa;
+    transition: border-color 0.3s ease;
+}
+
+.profile-select-block select:focus {
+    border-color: #0078d7;
+    outline: none;
+    background-color: #fff;
+}
+
+.profile-form-placeholder {
+    margin-top: 32px;
+    min-height: 200px;
+    transition: opacity 0.3s ease;
+}
+
+.loader {
+    margin-top: 16px;
+    color: #0078d7;
+    font-size: 14px;
+}
+
+/* Прелоадер */
+
+#preloader {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(255,255,255,0.6);
+    z-index: 9999;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .spinner {
+    width: 60px;
+    height: 60px;
+    border: 6px solid #f3f3f3;
+    border-top: 6px solid #007aff; /* Цвет можно сменить */
+    border-radius: 50%;
+    animation: spin 0.8s linear infinite;
+  }
+  
+  @keyframes spin {
+    0%   { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+  }
+  
+  /* Прелоадер */
+
+
+  /* Таблица */
+
+  .profile-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-family: "Segoe UI", sans-serif;
+    font-size: 14px;
+    margin-top: 12px;
+}
+
+.profile-table th,
+.profile-table td {
+    padding: 10px 12px;
+    border: 1px solid #ccc;
+    text-align: left;
+    vertical-align: middle;
+}
+
+.profile-table thead {
+    background-color: #f0f4f8;
+}
+
+.profile-table select.column-select {
+    width: 100%;
+    padding: 3px 10px;
+    font-size: 14px;
+    border-radius: 4px;
+    border: 1px solid #bbb;
+    background-color: #fff;
+    transition: border-color 0.2s ease;
+}
+
+.profile-table select.column-select:focus {
+    border-color: #0078d7;
+    outline: none;
+}
+
+.add-column-button-container {
+    text-align: right;
+    margin-top: 12px;
+}
+
+#addColumnBtn {
+    padding: 6px 12px;
+    background-color: #0078d7;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    font-size: 13px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+#addColumnBtn:hover {
+    background-color: #005fa3;
+}
+/* Таблица */
+
+
+/* Кнопка сохранить */
+
+button[type="submit"]:hover {
+    background-color: #005ea3;
+}
+button[type="submit"] {
+    background-color: #007acc;
+    border: none;
+    color: white;
+    padding: 10px 18px;
+    border-radius: 4px;
+    font-size: 14px;
+    cursor: pointer;
+    margin-top: 12px;
+    transition: background-color 0.3s ease;
+}
+
+/* Кнопка сохранить */
+
+/* Новый столбец */
+
+.profile-table th.new-column {
+    animation: fadeInColumn 0.4s ease-out;
+}
+
+.profile-table td.new-cell {
+    animation: fadeInCell 0.3s ease-in;
+}
+
+@keyframes fadeInColumn {
+    from {
+        opacity: 0;
+        transform: scaleY(0.8);
+    }
+    to {
+        opacity: 1;
+        transform: scaleY(1);
+    }
+}
+
+@keyframes fadeInCell {
+    from {
+        background-color: #eaf6ff;
+    }
+    to {
+        background-color: transparent;
+    }
+}
+
+/* Optional: highlight selected column header */
+.profile-table select.column-select:focus {
+    background-color: #eaf3ff;
+    border-color: #0078d7;
+}
+/* Новый столбец */
+
+/* Удалить профиль */
+.profile-actions {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+.profile-save-button {
+    padding: 10px 18px;
+    background-color: #0078d7;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+    transition: background-color 0.3s ease;
+}
+
+.profile-save-button:hover {
+    background-color: #005fa3;
+}
+
+.profile-delete-button {
+    padding: 10px 16px;
+    background-color: #e04343;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.profile-delete-button:hover {
+    background-color: #be2f2f;
+}
+/* Удалить профиль */
+
+
+.profile-settings-block {
+    margin-bottom: 20px;
+    padding: 16px;
+    background-color: #f5f7f9;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+}
+
+.profile-settings-block .form-group {
+    margin-bottom: 14px;
+}
+
+.profile-settings-block label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 6px;
+    color: #333;
+}
+
+.profile-settings-block input {
+    width: 100%;
+    padding: 8px 10px;
+    font-size: 14px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+
+.profile-select-block {
+    margin-bottom: 24px;
+    padding: 16px;
+    background-color: #f5f7fa;
+    border: 1px solid #d0d5dd;
+    border-radius: 8px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+    max-width: 500px;
+}
+
+.profile-label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    font-size: 14px;
+    color: #333;
+}
+
+#profile_select {
+    width: 100%;
+    padding: 3px 10px;
+    font-size: 14px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    background-color: #fff;
+    transition: border-color 0.3s ease;
+}
+
+#profile_select:focus {
+    border-color: #0078d7;
+    outline: none;
+}
+
+.config-format-block {
+    margin: 20px 0;
+    padding: 16px;
+    background: #f8fafd;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+.config-format-block h4 {
+    margin-bottom: 12px;
+    font-size: 15px;
+    font-weight: bold;
+    color: #444;
+}
+
+.config-format-block .form-group {
+    margin-bottom: 12px;
+}
+
+.config-format-block input {
+    width: 100%;
+    padding: 6px 8px;
+    font-size: 14px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.profile-settings-block label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 6px;
+    color: #333;
+}
+.form-group label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 6px;
+    color: #333;
+}
+
+
+.config-format-block {
+    padding: 16px;
+    background-color: #f8fafd;
+    border: 1px solid #d0d5dd;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.config-format-title {
+    font-weight: bold;
+    font-size: 15px;
+    margin-bottom: 12px;
+    color: #333;
+}
+
+.config-format-wrapper .form-group {
+    margin-bottom: 14px;
+}
+
+.config-format-wrapper label {
+    display: block;
+    font-weight: 500;
+    margin-bottom: 6px;
+    color: #444;
+}
+
+.config-format-wrapper input {
+    width: 100%;
+    padding: 8px 10px;
+    font-size: 14px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.toggle-config-btn {
+    background-color: #0078d7;
+    color: #fff;
+    border: none;
+    padding: 8px 12px;
+    font-size: 14px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-bottom: 12px;
+}
+
+.toggle-config-btn:hover {
+    background-color: #005fa3;
+}
+
+
+#option_extension {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    gap: 20px;
+    background: #f5f7fa;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    width:50%;
+  }
+
+  
+  #option_extension > div,
+#option_extension > label,
+#option_extension > input[type="text"] {
+  flex: 1 1 52px;
+  display: flex;
+  flex-direction: column;
+  font-size: 14px;
+}
+#option_extension label {
+    font-weight: 500;
+    margin-bottom: 5px;
+    color: #333;
+  }
+  
+  #option_extension select {
+    padding: 4px 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 14px;
+  }
+
+  
+  .price-settings-block {
+    margin-top: 15px;
+    padding: 10px;
+    border: 1px dashed #aaa;
+    background-color: #f9f9f9;
+    border-radius: 6px;
+  }
+  

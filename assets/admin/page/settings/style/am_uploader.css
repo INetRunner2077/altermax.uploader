@@ -1,0 +1,394 @@
+/* Popup загрузки */
+.upload-popup {
+  position: fixed;
+  top: 20%;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #fff;
+  border: 2px solid #007acc;
+  padding: 20px;
+  z-index: 9999;
+  max-width: 600px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.2);
+  display: none;
+}
+
+.upload-popup.show { display: block; }
+
+.popup-content h3 {
+  margin-top: 0;
+  font-size: 18px;
+}
+
+.popup-content ul { margin: 10px 0; padding-left: 20px; }
+
+.popup-content ul li { margin-bottom: 6px; color: #cc0000; }
+
+#popupCloseBtn {
+  margin-top: 10px;
+  padding: 6px 12px;
+  background-color: #007acc;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+/* Popup загрузки */
+
+/* Блок цены */
+.price-settings-block {
+  margin-top: 15px;
+  padding: 10px;
+  border: 1px dashed #aaa;
+  background-color: #f9f9f9;
+  border-radius: 6px;
+}
+
+.price-settings-label {
+  margin-bottom: 10px;
+  font-size: 14px;
+  color: #444;
+}
+/* Блок цены */
+
+
+/* изменить инфоблок */
+.change-iblock-btn {
+  background: none;
+  border: none;
+  color: #007acc;
+  font-size: 13px;
+  padding: 4px 6px;
+  margin-top: 6px;
+  cursor: pointer;
+  text-align: left;
+  transition: color 0.2s ease;
+}
+
+.change-iblock-btn:hover {
+  color: #005ea3;
+  text-decoration: underline;
+}
+/* изменить инфоблок */
+
+/* Прелоадер */
+
+#preloader {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(255,255,255,0.6);
+    z-index: 9999;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .spinner {
+    width: 60px;
+    height: 60px;
+    border: 6px solid #f3f3f3;
+    border-top: 6px solid #007aff; /* Цвет можно сменить */
+    border-radius: 50%;
+    animation: spin 0.8s linear infinite;
+  }
+  
+  @keyframes spin {
+    0%   { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+  }
+  
+  /* Прелоадер */
+
+  /* Таблица */
+
+  .import-container {
+    background: #f8f9fb;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 6px;
+    border: 1px solid #ddd;
+  }
+  
+  #importForm select,
+  #importForm input[type="file"],
+  #importForm label {
+    display: block;
+    margin-bottom: 12px;
+    font-size: 14px;
+  }
+  
+  #drawContainer {
+    margin-top: 30px;
+    padding: 15px;
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.05);
+  }
+  
+  #drawContainer table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+  }
+  
+  #drawContainer th,
+  #drawContainer td {
+    border: 1px solid #ccc;
+    padding: 8px;
+    font-size: 13px;
+    text-align: left;
+  }
+  
+  #drawContainer th {
+    background-color: #f0f2f5;
+  }
+  
+  #option_extension {
+    margin-bottom: 16px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+  
+  #option_check {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  button[type="submit"] {
+    background-color: #007acc;
+    border: none;
+    color: white;
+    padding: 10px 18px;
+    border-radius: 4px;
+    font-size: 14px;
+    cursor: pointer;
+    margin-top: 12px;
+    transition: background-color 0.3s ease;
+  }
+  
+  button[type="submit"]:hover {
+    background-color: #005ea3;
+  }
+  
+  select.column-select {
+    width: 100%;
+  }
+
+  /* Таблица */
+
+  /* Настройки */
+
+  #option_extension {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    gap: 20px;
+    background: #f5f7fa;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    width:50%;
+  }
+  
+  #option_extension > div,
+  #option_extension > label,
+  #option_extension > input[type="text"] {
+    flex: 1 1 52px;
+    display: flex;
+    flex-direction: column;
+    font-size: 14px;
+  }
+  
+  #option_extension label {
+    font-weight: 500;
+    margin-bottom: 5px;
+    color: #333;
+  }
+  
+  #option_extension input[type="text"],
+  #option_extension select {
+    padding: 4px 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 14px;
+  }
+  
+  #option_extension input[type="text"]:focus,
+  #option_extension select:focus {
+    outline: none;
+    border-color: #007acc;
+    box-shadow: 0 0 0 2px rgba(0,122,204,0.1);
+  }
+  
+
+   /* Кнопка загрузки */
+
+
+   .custom-file-wrapper {
+    position: relative;
+    display: inline-block;
+    overflow: hidden;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    background-color: #fff;
+    padding: 8px 16px;
+    color: #333;
+    font-size: 14px;
+    cursor: pointer;
+    transition: border-color 0.3s ease;
+    max-width: 320px;
+  }
+  
+  .custom-file-wrapper:hover {
+    border-color: #007acc;
+    box-shadow: 0 0 0 2px rgba(0,122,204,0.1);
+  }
+  
+  .custom-file-wrapper input[type="file"] {
+    position: absolute;
+    left: 0;
+    top: 0;
+    opacity: 0;
+    cursor: pointer;
+    height: 100%;
+    width: 100%;
+  }
+  
+  .custom-file-wrapper::before {
+    content: "\1F4C1 Загрузить файл";
+    display: inline-block;
+  }
+  
+     /* Кнопка загрузки */
+
+
+
+.import-card {
+  background-color: #ffffff;
+  border: 1px solid #e0e4ea;
+  border-radius: 12px;
+  padding: 28px 32px;
+  /* max-width: 650px; */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  font-family: 'Segoe UI', sans-serif;
+  margin-top: 40px;
+}
+
+.import-card h2 {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 24px;
+  color: #2c2e30;
+}
+
+.import-card .form-group {
+  margin-bottom: 24px;
+  display: flex;
+  flex-direction: column;
+}
+
+.import-card label {
+  font-weight: 600;
+  font-size: 14px;
+  margin-bottom: 6px;
+  color: #333;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.import-card label i {
+  color: #007acc;
+  font-size: 16px;
+}
+
+.import-card select {
+  padding: 4px 12px;
+  border-radius: 6px;
+  border: 1px solid #cbd1d8;
+  background-color: #fff;
+  font-size: 14px;
+  transition: border-color 0.2s ease;
+}
+
+.import-card select:focus {
+  border-color: #007acc;
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(0, 122, 204, 0.1);
+}
+
+.custom-file-wrapper {
+  border: 1px dashed #bbb;
+  border-radius: 6px;
+  padding: 10px 14px;
+  background-color: #f8fafd;
+  cursor: pointer;
+  transition: border-color 0.3s ease;
+  max-width: 100%;
+}
+
+
+.config-format-wrapper {
+  margin: 24px 0;
+  padding: 16px;
+  background-color: #f8fafd;
+  border: 1px solid #d0d5dd;
+  border-radius: 8px;
+}
+
+.config-format-title {
+  font-size: 15px;
+  font-weight: 600;
+  margin-bottom: 12px;
+  color: #333;
+}
+
+.config-format-wrapper .form-group {
+  margin-bottom: 14px;
+}
+
+.config-format-wrapper label {
+  display: block;
+  font-weight: 500;
+  margin-bottom: 6px;
+  color: #444;
+}
+
+.config-format-wrapper input {
+  width: 100%;
+  padding: 8px 10px;
+  font-size: 14px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.toggle-config-btn {
+  background-color: #0078d7;
+  color: #fff;
+  border: none;
+  padding: 8px 12px;
+  font-size: 14px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.toggle-config-btn:hover {
+  background-color: #005fa3;
+}
+.select-cell {
+  min-width: 150px;
+  vertical-align: top;
+  padding: 6px;
+}
+
+.column-selected {
+  background-color: #005fa3 !important;
+  border: 2px solid #3399ff;
+  box-shadow: inset 0 0 3px rgba(51, 153, 255, 0.5);
+}
